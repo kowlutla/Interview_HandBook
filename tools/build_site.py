@@ -265,6 +265,7 @@ INT_TOPICS = [  # slug, short title. Order = reading order. Only topics whose pa
     ('design-patterns-lld', 'Design Patterns and LLD'),
     ('security-api-design', 'Security and API Design'),
     ('resume-deep-dive', 'Your Projects: Resume Deep Dive'),
+    ('salesforce-experience', 'Salesforce Experience'),
     ('data-engineering', 'Data Engineering (Avro, Iceberg)'),
     ('spark', 'Apache Spark'),
     ('hld-approach', 'HLD: Interview Approach and Estimation'),
@@ -293,7 +294,7 @@ IV_GROUPS = [  # (group title, [slugs]); a group is shown only if it has built p
     ('Architecture', ['microservices-rest', 'distributed-systems', 'design-patterns-lld', 'security-api-design']),
     ('Data Engineering', ['data-engineering', 'spark']),
     ('System Design (HLD)', ['hld-approach', 'hld-networking-api', 'hld-scaling-caching', 'hld-databases', 'hld-replication-sharding', 'hld-distributed-theory', 'hld-async-messaging', 'hld-resilience', 'hld-microservices-arch', 'hld-cross-cutting', 'hld-building-blocks', 'hld-real-world-scenarios', 'hld-design-tradeoffs']),
-    ('Your Experience', ['resume-deep-dive']),
+    ('Your Experience', ['resume-deep-dive', 'salesforce-experience']),
 ]
 _ord = [x for _g, _sl in IV_GROUPS for x in _sl]
 INT_TOPICS.sort(key=lambda t: _ord.index(t[0]) if t[0] in _ord else 999)
